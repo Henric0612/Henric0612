@@ -15,14 +15,12 @@ production engineering foundation into MLOps, AI platforms, and LLM infrastructu
 
 ## Selected Projects
 
-### AI-Powered RAG Knowledge Platform
+### [RAG News Intelligence Platform](https://github.com/Henric0612/rag-news-intelligence-platform)
 
-A full-stack RAG system combining document ingestion, semantic retrieval,
-reranking, LLM-based question answering, REST APIs, and automated testing.
+A full-stack RAG system combining news and document ingestion, semantic retrieval,
+reranking, local LLM question answering, REST APIs, and automated testing.
 
 **Focus:** RAG · LLM Applications · Retrieval · Backend Engineering · Testing
-
-→ `XU-AI-RAG`
 
 ### Distributed ML Training Platform
 
